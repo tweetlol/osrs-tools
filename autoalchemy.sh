@@ -1,0 +1,35 @@
+#!/bin/bash
+
+# use ydotool for wayland
+# use xdotool for x11
+
+delta=1 #time between clicks
+hold=$(bc -l <<< "scale=5; $delta - 0.2 + 0.4 * $RANDOM / 32768") #variation
+
+
+point() {
+    #ydotool mousemove --absolute $1 $2
+    xdotool mousemove $1 $2
+    sleep $(bc -l <<< "scale=5; 0.06 + 0.03 * $RANDOM / 32768")
+}
+
+click() {
+    #ydotool click 0x40
+    xdotool mousedown 1
+    sleep $(bc -l <<< "scale=5; 0.06 + 0.03 * $RANDOM / 32768") #time between button down and button up
+    #ydotool click 0x80
+    xdotool mouseup 1
+}
+
+
+loop() {
+    #find alchemy button and click it
+    point 1456 565
+    click
+    #find first item and click it
+    point 1461 400
+    click
+}
+
+
+loop "$@"
