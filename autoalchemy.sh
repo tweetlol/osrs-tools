@@ -3,7 +3,7 @@
 # use ydotool for wayland
 # use xdotool for x11
 
-delta=1 #time between clicks
+delta=2 #time between clicks
 hold=$(bc -l <<< "scale=5; $delta - 0.2 + 0.4 * $RANDOM / 32768") #variation
 
 
@@ -23,6 +23,15 @@ click() {
 
 
 loop() {
+    for((i=0; i<$1; i++)); do
+        #find alchemy button and click it
+        point 1456 565
+        click
+        #find first item and click it
+        point 1461 400
+        click
+        sleep $hold
+    done
     #find alchemy button and click it
     point 1456 565
     click
