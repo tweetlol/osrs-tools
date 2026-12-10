@@ -29,7 +29,7 @@ loop() {
     click
     sleep $hold
 
-    for((i=0; i<=$1; i++)); do
+    for((i=0; i<$1; i++)); do
         #find alchemy button and click it
         point 1456 565
         click
@@ -39,7 +39,7 @@ loop() {
         sleep $hold
     done
 
-    for((i=0; i<=$2; i++)); do
+    for((i=0; i<$2; i++)); do
         #find alchemy button and click it
         point 1456 565
         click
@@ -49,7 +49,7 @@ loop() {
         sleep $hold
     done
 
-    for((i=0; i<=$3; i++)); do
+    for((i=0; i<$3; i++)); do
         #find alchemy button and click it
         point 1456 565
         click
@@ -59,7 +59,7 @@ loop() {
         sleep $hold
     done
 
-    for((i=0; i<=$4; i++)); do
+    for((i=0; i<$4; i++)); do
         #find alchemy button and click it
         point 1456 565
         click
