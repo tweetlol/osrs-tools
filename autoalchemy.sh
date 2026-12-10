@@ -25,7 +25,7 @@ click() {
 
 loop() {
     #find magic tab and click it, so i can look at inventory while calling the script
-    point 1730 100
+    point 1627 354
     click
     sleep $hold
 
