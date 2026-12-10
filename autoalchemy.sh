@@ -3,7 +3,7 @@
 # use ydotool for wayland
 # use xdotool for x11
 
-delta=2.2 #time between clicks
+delta=3.2 #time between clicks
 hold=$(bc -l <<< "scale=5; $delta - 0.2 + 0.4 * $RANDOM / 32768") #variation
 
 
