@@ -3,7 +3,7 @@
 # use ydotool for wayland
 # use xdotool for x11
 
-delta=2 #time between clicks
+delta=2.2 #time between clicks
 hold=$(bc -l <<< "scale=5; $delta - 0.2 + 0.4 * $RANDOM / 32768") #variation
 
 
@@ -23,21 +23,45 @@ click() {
 
 
 loop() {
-    for((i=0; i<$1; i++)); do
+    for((i=0; i<=$1; i++)); do
         #find alchemy button and click it
-        point 1456 565
+        point "$((1456 + RANDOM % 5 - 2))" "$((565 + RANDOM % 5 - 2))"
         click
         #find first item and click it
-        point 1461 400
+        point "$((1461 + RANDOM % 5 - 2))" "$((400 + RANDOM % 5 - 2))"
         click
         sleep $hold
     done
-    #find alchemy button and click it
-    point 1456 565
-    click
-    #find first item and click it
-    point 1461 400
-    click
+
+    for((i=0; i<=$2; i++)); do
+        #find alchemy button and click it
+        point "$((1456 + RANDOM % 5 - 2))" "$((565 + RANDOM % 5 - 2))"
+        click
+        #find second item and click it
+        point "$((1504 + RANDOM % 5 - 2))" "$((400 + RANDOM % 5 - 2))"
+        click
+        sleep $hold
+    done
+
+    for((i=0; i<=$3; i++)); do
+        #find alchemy button and click it
+        point "$((1456 + RANDOM % 5 - 2))" "$((565 + RANDOM % 5 - 2))"
+        click
+        #find third item and click it
+        point "$((1545 + RANDOM % 5 - 2))" "$((400 + RANDOM % 5 - 2))"
+        click
+        sleep $hold
+    done
+
+    for((i=0; i<=$4; i++)); do
+        #find alchemy button and click it
+        point "$((1456 + RANDOM % 5 - 2))" "$((565 + RANDOM % 5 - 2))"
+        click
+        #find fourth item and click it
+        point "$((1590 + RANDOM % 5 - 2))" "$((400 + RANDOM % 5 - 2))"
+        click
+        sleep $hold
+    done
 }
 
 
