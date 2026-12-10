@@ -33,7 +33,7 @@ loop() {
         #find alchemy button and click it
         point 1456 565
         click
-        #find first item and click it
+        #find item 1 1 and click it
         point 1461 400
         click
         sleep $hold
@@ -43,7 +43,7 @@ loop() {
         #find alchemy button and click it
         point 1456 565
         click
-        #find second item and click it
+        #find item 1 2 and click it
         point 1504 400
         click
         sleep $hold
@@ -53,7 +53,7 @@ loop() {
         #find alchemy button and click it
         point 1456 565
         click
-        #find third item and click it
+        #find item 1 3 and click it
         point 1545 400
         click
         sleep $hold
@@ -63,8 +63,128 @@ loop() {
         #find alchemy button and click it
         point 1456 565
         click
-        #find fourth item and click it
+        #find item 1 4 and click it
         point 1590 400
+        click
+        sleep $hold
+    done
+
+    for((i = 0; i < ${5:-0}; i++)); do
+        #find alchemy button and click it
+        point 1456 565
+        click
+        #find item 2 1 and click it
+        point 1461 441
+        click
+        sleep $hold
+    done
+
+    for((i = 0; i < ${6:-0}; i++)); do
+        #find alchemy button and click it
+        point 1456 565
+        click
+        #find item 2 2 and click it
+        point 1504 441
+        click
+        sleep $hold
+    done
+
+    for((i = 0; i < ${7:-0}; i++)); do
+        #find alchemy button and click it
+        point 1456 565
+        click
+        #find item 2 3 and click it
+        point 1545 441
+        click
+        sleep $hold
+    done
+
+    for((i = 0; i < ${8:-0}; i++)); do
+        #find alchemy button and click it
+        point 1456 565
+        click
+        #find item 2 4 and click it
+        point 1590 441
+        click
+        sleep $hold
+    done
+
+    for((i = 0; i < ${9:-0}; i++)); do
+        #find alchemy button and click it
+        point 1456 565
+        click
+        #find item 3 1 and click it
+        point 1461 474
+        click
+        sleep $hold
+    done
+
+    for((i = 0; i < ${10:-0}; i++)); do
+        #find alchemy button and click it
+        point 1456 565
+        click
+        #find item 3 2 and click it
+        point 1504 474
+        click
+        sleep $hold
+    done
+
+    for((i = 0; i < ${11:-0}; i++)); do
+        #find alchemy button and click it
+        point 1456 565
+        click
+        #find item 3 3 and click it
+        point 1545 474
+        click
+        sleep $hold
+    done
+
+    for((i = 0; i < ${12:-0}; i++)); do
+        #find alchemy button and click it
+        point 1456 565
+        click
+        #find item 3 4 and click it
+        point 1590 474
+        click
+        sleep $hold
+    done
+
+    for((i = 0; i < ${13:-0}; i++)); do
+        #find alchemy button and click it
+        point 1456 565
+        click
+        #find item 4 1 and click it
+        point 1461 511
+        click
+        sleep $hold
+    done
+
+    for((i = 0; i < ${14:-0}; i++)); do
+        #find alchemy button and click it
+        point 1456 565
+        click
+        #find item 4 2 and click it
+        point 1504 511
+        click
+        sleep $hold
+    done
+
+    for((i = 0; i < ${15:-0}; i++)); do
+        #find alchemy button and click it
+        point 1456 565
+        click
+        #find item 4 3 and click it
+        point 1545 511
+        click
+        sleep $hold
+    done
+
+    for((i = 0; i < ${16:-0}; i++)); do
+        #find alchemy button and click it
+        point 1456 565
+        click
+        #find item 4 4 and click it
+        point 1590 511
         click
         sleep $hold
     done
